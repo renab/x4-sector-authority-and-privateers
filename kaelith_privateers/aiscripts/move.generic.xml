@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<diff>
+  <!-- Local script parameters only. Never edit KUDA profiles or restart active orders. -->
+  <add sel="/aiscript/init" pos="prepend">
+    <do_if value="this.assignedcontrolled.isplayerowned and ((@this.assignedcontrolled.pilot.$renabDryOp.exists and this.assignedcontrolled.boardingoperation == this.assignedcontrolled.pilot.$renabDryOp and @this.assignedcontrolled.order.id == 'Board') or (@this.assignedcontrolled.pilot.$renabDryOrder.exists and this.assignedcontrolled.order == this.assignedcontrolled.pilot.$renabDryOrder) or (@this.assignedcontrolled.pilot.$renabSecurityOrder.exists and this.assignedcontrolled.order == this.assignedcontrolled.pilot.$renabSecurityOrder) or (@this.assignedcontrolled.pilot.$renabCourse.exists and this.assignedcontrolled.order == this.assignedcontrolled.pilot.$renabCourse))">
+      <do_if value="@$kAAITParam_isAvoidHighRisk"><set_value name="$kAAITParam_isAvoidHighRisk" exact="false"/></do_if>
+    </do_if>
+  </add>
+</diff>

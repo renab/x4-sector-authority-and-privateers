@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="kaelith_privateers" name="Sector Authority &amp; Privateers" description="Interworlds fleet behaviours for capital-led sector defense, anti-piracy patrols, privateering and sector logistics for auxiliaries of any size." author="Renab" version="095" date="2026-12-20" save="0">
+  <dependency version="800"/>
+  <dependency id="SW Interworlds" version="091"/>
+  <dependency id="DeadAirAITweaks_kuerteeAttackAITweaks" optional="true"/>
+</content>
